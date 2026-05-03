@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Münevver! 👋
 
-<!--
-**munevvercomert/munevvercomert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Engineering Student | 2nd Year
+I am a passionate Computer Engineering student focused on building a strong foundation in software development and artificial intelligence.
 
-Here are some ideas to get you started:
+- 🔭 Currently sharpening my skills in **Java**, **C**, and **Python**.
+- 🧠 Deeply interested in **Artificial Intelligence**, **Reasoning Models**, and **Error Analysis**.
+- 🛠️ Actively working on technical projects involving model behavior analysis.
+- 🧶 In my free time, I enjoy the creative art of **knitting**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Interests
+- **Languages:** Java, Python, C
+- **Specializations:** Error Analysis, Model Behavior, AI Reasoning
+- **Tools:** VS Code, Git/GitHub
+
+### 📈 Current Focus
+I am currently working on a report for **TEKNOFEST** focusing on error analysis and model behavior. 
+
+---
+📫 **How to reach me:** 
+[LinkedIn](https://tr.linkedin.com/in/m%C3%BCnevver-c%C3%B6mert-9a26292a9)
