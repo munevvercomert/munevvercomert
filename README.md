@@ -1,6 +1,6 @@
 # Hi there, I'm Münevver! 👋
 
-### 💻 Computer Engineering Student | 2nd Year
+### 💻 Computer Engineering Student | 3rd Year
 I am a passionate Computer Engineering student focused on building a strong foundation in software development and artificial intelligence.
 
 - 🔭 Currently sharpening my skills in **Java**, **C**, and **Python**.
@@ -14,8 +14,9 @@ I am a passionate Computer Engineering student focused on building a strong foun
 - **Tools:** VS Code, Git/GitHub
 
 ### 📈 Current Focus
-I am currently working on a report for **TEKNOFEST** focusing on error analysis and model behavior. 
+- 🔬 Developing a sensor-based smart fall detection system for a **TÜBİTAK 2209-A** research project.
+- 🎮 Building 2D simulation games and desktop applications using **Godot Engine** and **Java Swing**.
 
 ---
 📫 **How to reach me:** 
-[LinkedIn](https://tr.linkedin.com/in/m%C3%BCnevver-c%C3%B6mert-9a26292a9)
+[LinkedIn](https://tr.linkedin.com/in/münevver-cömert) 
